@@ -17,7 +17,7 @@
 }
 body{font-family:var(--font-body);background:var(--bg);color:var(--dark);min-height:100vh;display:flex;flex-direction:column}
 
-/* ── NAV ── */
+
 nav{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100;height:62px;display:flex;align-items:center;padding:0 28px;gap:14px;box-shadow:0 1px 12px rgba(0,0,0,.04)}
 .nav-logo{font-family:var(--font-display);font-size:22px;font-weight:600;color:var(--pk);cursor:pointer;border:none;background:none;letter-spacing:.04em;flex-shrink:0}
 .nav-search{flex:1;max-width:480px;margin:0 auto;position:relative}
@@ -32,11 +32,11 @@ nav{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;
 .nav-txt-btn:hover{background:var(--pk-bg);color:var(--pk)}
 .badge{position:absolute;top:2px;right:2px;background:var(--pk);color:#fff;border-radius:50%;width:16px;height:16px;font-size:9px;display:flex;align-items:center;justify-content:center;font-weight:700;border:2px solid #fff}
 
-/* ── PAGES ── */
+
 .page{display:none;flex:1;flex-direction:column}
 .page.active{display:flex}
 
-/* ── HERO ── */
+
 .hero{background:linear-gradient(135deg,#fff0f7 0%,#fce4f0 60%,#f8d0e8 100%);padding:70px 28px 80px;text-align:center;position:relative;overflow:hidden;min-height:340px;display:flex;align-items:center;justify-content:center}
 .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 80% 20%,rgba(233,30,140,.08) 0%,transparent 60%)}
 .hero-sp{position:absolute;color:rgba(233,30,140,.25);font-size:20px;pointer-events:none}
@@ -49,7 +49,7 @@ nav{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;
 .btn-outline{background:#fff;color:var(--pk);border:1.5px solid var(--pk);padding:11px 26px;border-radius:26px;font-size:14px;font-weight:600;cursor:pointer;font-family:var(--font-body);transition:all .2s}
 .btn-outline:hover{background:var(--pk-bg)}
 
-/* ── SECTIONS ── */
+
 .sec{padding:56px 28px;max-width:1280px;margin:0 auto;width:100%}
 .sec-title{font-family:var(--font-display);font-size:clamp(24px,3vw,34px);color:var(--dark);margin-bottom:32px;text-align:center}
 .sec-title span{color:var(--pk);font-style:italic}
@@ -58,14 +58,14 @@ nav{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;
 .view-all-btn{font-size:13px;color:var(--mid);background:none;border:none;cursor:pointer;font-family:var(--font-body);font-weight:500;display:flex;align-items:center;gap:4px;transition:color .2s}
 .view-all-btn:hover{color:var(--pk)}
 
-/* ── CATEGORIES ── */
+
 .cats-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
 .cat-card{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius);padding:24px 14px;text-align:center;cursor:pointer;transition:border-color .2s,transform .2s,box-shadow .2s}
 .cat-card:hover{border-color:var(--pk2);transform:translateY(-3px);box-shadow:var(--shadow-lg)}
 .cat-icon{margin-bottom:10px;display:flex;align-items:center;justify-content:center;color:var(--pk)}
 .cat-name{font-size:13.5px;font-weight:500;color:var(--dark)}
 
-/* ── PRODUCT GRID ── */
+
 .products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
 .product-card{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius);overflow:hidden;cursor:pointer;transition:transform .2s,box-shadow .2s;position:relative}
 .product-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
@@ -87,7 +87,7 @@ nav{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;
 .add-cart-btn:hover{background:var(--pk-hover);transform:scale(1.1)}
 .add-cart-btn svg{color:#fff}
 
-/* ── PRODUCTS PAGE ── */
+
 .products-page{padding:36px 28px;max-width:1280px;margin:0 auto;width:100%}
 .products-page h1{font-family:var(--font-display);font-size:32px;color:var(--dark);margin-bottom:22px}
 .search-row{display:flex;gap:10px;margin-bottom:14px}
@@ -103,7 +103,6 @@ nav{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;
 .filter-chip.active,.filter-chip:hover{border-color:var(--pk);color:var(--pk);background:var(--pk-bg)}
 .prod-count{font-size:13px;color:var(--light);margin-bottom:18px}
 
-/* ── PRODUCT DETAIL PAGE ── */
 .detail-page{padding:36px 28px;max-width:1100px;margin:0 auto;width:100%}
 .detail-back{display:flex;align-items:center;gap:6px;font-size:13.5px;color:var(--mid);background:none;border:none;cursor:pointer;font-family:var(--font-body);margin-bottom:24px;transition:color .2s}
 .detail-back:hover{color:var(--pk)}
@@ -129,7 +128,7 @@ nav{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;
 .detail-wish-btn{width:44px;height:44px;border:1.5px solid var(--border);background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:20px;color:var(--light);transition:all .2s;flex-shrink:0}
 .detail-wish-btn:hover,.detail-wish-btn.active{border-color:var(--pk);color:var(--pk)}
 
-/* Reviews */
+
 .reviews-section{margin-top:8px}
 .reviews-title{font-family:var(--font-display);font-size:22px;color:var(--dark);margin-bottom:20px}
 .review-form{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius);padding:22px;margin-bottom:24px}
@@ -148,11 +147,10 @@ nav{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;
 .review-text{font-size:13.5px;color:var(--mid);line-height:1.6}
 .no-reviews{font-size:13.5px;color:var(--light);padding:8px 0}
 
-/* ── FAVORITES PAGE ── */
 .favs-page{padding:36px 28px;max-width:1280px;margin:0 auto;width:100%}
 .favs-title{font-family:var(--font-display);font-size:28px;color:var(--dark);display:flex;align-items:center;gap:10px;margin-bottom:28px}
 
-/* ── NOTIFICATIONS ── */
+
 .notif-wrap{position:relative}
 .notif-panel{position:absolute;top:calc(100% + 8px);right:0;width:320px;background:#fff;border:1.5px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow-lg);z-index:200;overflow:hidden;display:none}
 .notif-panel.open{display:block}
@@ -173,7 +171,7 @@ nav{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;
 .notif-del:hover{color:#dc2626}
 .notif-empty{padding:28px 16px;text-align:center;font-size:13.5px;color:var(--light)}
 
-/* ── AUTH ── */
+
 .auth-page{background:var(--pk-bg);flex:1;display:flex;align-items:center;justify-content:center;padding:40px 24px}
 .auth-card{background:#fff;border-radius:var(--radius);padding:44px 38px;width:100%;max-width:400px;box-shadow:var(--shadow-lg)}
 .auth-icon{text-align:center;margin-bottom:18px;font-size:36px}
